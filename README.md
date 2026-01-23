@@ -41,7 +41,8 @@ The goal is to segment customers based on purchase frequency and identify high-v
 
 ## 📁 Project Files
 - `customer_purchase_frequency_analysis.ipynb` – Main analysis notebook
-- `customer_purchase_frequency_1000.xlsx` – Input dataset
+- `customer_purchase_frequency_1000
+  (1).xlsx` – Input dataset
 - `customer_frequency_analysis_output.xlsx` – Final analyzed output
 
 ## ▶️ How to Run
